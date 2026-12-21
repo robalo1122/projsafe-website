@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — ProjSafe</title><meta name="description" content="Help with the ProjSafe dashboard, Android app and site gateway.">
+<meta name="theme-color" content="#16171B">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Support — ProjSafe"><meta property="og:description" content="Help with the ProjSafe dashboard, Android app and site gateway.">
+<meta property="og:image" content="https://projsafe.com/img/dashboard-home.webp">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="ProjSafe home"><img src="img/logo-white.svg" alt="ProjSafe" width="128" height="34"></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main"><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="clients.html">Clients</a><a href="blog/index.html">Blog</a><a href="about.html">About us</a><a class="login" href="login.html">Client login</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Support</div><h1>How can we help?</h1>
+  <p>Email <a style="color:#fff;text-decoration:underline" href="mailto:usman.naseer@projsafe.com">usman.naseer@projsafe.com</a>. We reply within one business day.</p></div></section>
+<section><div class="wrap prose">
+  <h2>Signing in</h2>
+  <ul><li><b>Forgot your password?</b> Ask your company's ProjSafe administrator for a temporary password, or email us.</li>
+    <li><b>"Too many wrong passwords"</b> means the account is locked for 15 minutes after 5 wrong tries. Wait, then try again.</li>
+    <li><b>On the app</b> you stay signed in for 30 days. Use <i>Account › Sign out on all devices</i> if a phone is lost.</li></ul>
+  <h2>The Android app</h2>
+  <ul><li>The app shows the same data as the dashboard, for the sites your role allows.</li>
+    <li>Pull down on any screen to refresh. Live feeders refresh every minute.</li>
+    <li>If the app says it can't reach ProjSafe, check the phone's internet connection.</li></ul>
+  <h2>Site gateway (live feeder data)</h2>
+  <ul><li>A feeder showing <i>no recent data</i> usually means the gateway PC is off, or its connection to the PLC or the
+      internet is down. The gateway keeps readings and sends them when the connection is back.</li>
+    <li>New tags appear as <i>needs mapping</i> until an administrator describes them under Settings › Site gateways &amp; feeders.</li></ul>
+  <h2>Your data and privacy</h2>
+  <p>See our <a href="privacy.html">privacy policy</a>, <a href="terms.html">terms of use</a> and how to
+    <a href="delete-account.html">delete an account or data</a>.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><a href="index.html"><img src="img/logo-white.svg" alt="ProjSafe" width="140" height="37"></a>
+    <p style="margin:12px 0 0;max-width:340px">Energy management for mines, mills and heavy industry. Based in Toronto, Ontario,
+      working across Canada.</p>
+    <p style="margin:10px 0 0"><a href="mailto:usman.naseer@projsafe.com" style="display:inline">usman.naseer@projsafe.com</a></p></div>
+  <div><h4>Company</h4><a href="index.html#services">Services</a><a href="platform.html">Platform</a>
+    <a href="platform.html#app">Mobile app</a><a href="clients.html">Clients</a><a href="about.html">About us</a></div>
+  <div><h4>Resources</h4><a href="blog/index.html">Blog</a><a href="support.html">Support</a>
+    <a href="about.html#contact">Book an intro call</a><a href="login.html">Client login</a></div>
+  <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+    <a href="cookies.html">Cookie settings</a><a href="delete-account.html">Delete account or data</a></div>
+  <div class="legal">© <span id="yr"></span> ProjSafe. All rights reserved. Dashboard and app images on this site show
+    demonstration data.</div>
+</div></footer>
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+  <p><b style="color:var(--navy)">Cookies on this site.</b> We use only the cookies needed for the site and the client
+    dashboard to work. We don't use advertising or tracking cookies. <a href="cookies.html">Cookie settings</a></p>
+  <div class="row"><button class="ok" onclick="psCookie('essential')">OK</button>
+    <button class="set" onclick="location.href='cookies.html'">Settings</button></div>
+</div>
+<script src="site.js"></script>
+</body></html>

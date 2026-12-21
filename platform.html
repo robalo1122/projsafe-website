@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platform — ProjSafe Energy Command Center and app</title><meta name="description" content="A tour of the ProjSafe Energy Command Center and Android app: live feeder data, unusual-use alerts, Ontario peak forecasting and site dashboards.">
+<meta name="theme-color" content="#16171B">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Platform — ProjSafe Energy Command Center and app"><meta property="og:description" content="A tour of the ProjSafe Energy Command Center and Android app: live feeder data, unusual-use alerts, Ontario peak forecasting and site dashboards.">
+<meta property="og:image" content="https://projsafe.com/img/dashboard-home.webp">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="ProjSafe home"><img src="img/logo-white.svg" alt="ProjSafe" width="128" height="34"></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main"><a href="index.html">Home</a><a href="platform.html" class="on">Platform</a><a href="clients.html">Clients</a><a href="blog/index.html">Blog</a><a href="about.html">About us</a><a class="login" href="login.html">Client login</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Platform</div>
+  <h1>See what your energy is doing, live</h1>
+  <p>One Energy Command Center for every site, an Android app for the people who run them, and a small gateway that reads the
+    meters you already have. All images below show demonstration data.</p></div></section>
+
+<section><div class="wrap">
+  <div class="tour">
+    <div><div class="kicker">Corporate and site</div><h3>Every site, side by side</h3>
+      <p>Corporate users see all sites with energy, cost, intensity and carbon; one click opens any site. Site leaders see only
+        their own site, with the complete dashboard.</p>
+      <ul class="ticks"><li>Month-to-date energy, cost and kWh per tonne against budget</li><li>Diesel and propane by meter</li>
+        <li>A daily action list built from the data</li></ul></div>
+    <div><img class="shot" src="img/dashboard-home.webp" alt="Energy Manager Home dashboard" loading="lazy"></div>
+  </div>
+
+  <div class="tour rev">
+    <div><div class="kicker">Live data</div><h3>Feeders straight from the PLC</h3>
+      <p>The ProjSafe gateway reads feeder kW from the site's PLC or SCADA over OPC UA every minute and sends it out over HTTPS.
+        It is read-only and outbound-only, keeps readings if the internet drops, and reconnects by itself.</p>
+      <ul class="ticks"><li>Each feeder described from the single-line diagram: what it covers, its area</li>
+        <li>Status at a glance: live, no recent data, needs mapping</li><li>Trend for the last 6 hours, day or week</li></ul></div>
+    <div><img class="shot" src="img/dashboard-feeders.webp" alt="Live feeders from the site PLC" loading="lazy"></div>
+  </div>
+
+  <div class="tour">
+    <div><div class="kicker">Unusual use</div><h3>Alerts that say what changed, and what it costs</h3>
+      <p>Each area is compared with what its production and weather explain. When ventilation, compressed air or night base
+        load drifts, ProjSafe says so in plain words, in MWh and dollars, before the monthly bill does.</p>
+      <ul class="ticks"><li>Area use against production and weather</li><li>Night base-load creep</li>
+        <li>Feeders against their normal for the hour of the week; stuck meters</li></ul></div>
+    <div><img class="shot" src="img/dashboard-alerts.webp" alt="Alerts and actions with unusual-use findings" loading="lazy"></div>
+  </div>
+
+  <div class="tour rev">
+    <div><div class="kicker">Ontario peaks</div><h3>The chance of a top-5 peak, with proof</h3>
+      <p>A machine-learning model trained on years of Ontario demand, weather and calendar gives each day's chance of a
+        Global Adjustment peak. Every past season is replayed to show peaks caught and alert days needed, so each site can
+        choose its own trade-off.</p>
+      <ul class="ticks"><li>Back-test on past seasons, scored on the real 5 peak hours</li><li>Feeds the Peak-Day Action Plan</li>
+        <li>Alberta 12CP and demand charges too</li></ul></div>
+    <div><img class="shot" src="img/dashboard-peak-model.webp" alt="Peak model back-test" loading="lazy"></div>
+  </div>
+
+  <div class="tour">
+    <div><div class="kicker">Site dashboard</div><h3>Why consumption is high</h3>
+      <p>Electricity per feeder, diesel and propane per meter, production and weather in one place, with the change explained
+        system by system. GHG emissions and savings by month, quarter and year.</p></div>
+    <div><img class="shot" src="img/dashboard-site.webp" alt="Site energy dashboard" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="alt" id="app"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Mobile app</div><h2>ProjSafe for Android</h2>
+    <p>The numbers that matter, wherever you are: site KPIs, live feeders, Ontario peak risk and alerts. You stay signed in on
+      your phone for 30 days, and you only see the sites your role allows.</p></div>
+  <div class="phones">
+    <div><div class="phone"><img src="img/app-login.webp" alt="App sign-in" loading="lazy"></div><div class="phone-cap">Sign in</div></div>
+    <div><div class="phone"><img src="img/app-site.webp" alt="App site KPIs" loading="lazy"></div><div class="phone-cap">Site KPIs</div></div>
+    <div><div class="phone"><img src="img/app-feeder.webp" alt="App feeder trend" loading="lazy"></div><div class="phone-cap">Live feeder</div></div>
+    <div><div class="phone"><img src="img/app-alerts.webp" alt="App alerts" loading="lazy"></div><div class="phone-cap">Alerts</div></div>
+  </div>
+  <p style="text-align:center;color:var(--muted);margin-top:22px">Push alerts for peak risk, unusual use and feeders that stop
+    sending are coming with the Play Store release.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div class="kicker">Security</div><h2>Built for mine IT and OT teams</h2></div>
+  <div class="grid g4">
+    <div class="card"><div class="icon">👁️</div><h3>Read-only</h3><p>The gateway never writes to a PLC or changes a setting.</p></div>
+    <div class="card"><div class="icon">⬆️</div><h3>Outbound only</h3><p>The site sends data out over HTTPS. Nothing connects into the control network.</p></div>
+    <div class="card"><div class="icon">🔑</div><h3>Per-site keys</h3><p>Each gateway has its own key, stored only as a hash, and can be revoked at once.</p></div>
+    <div class="card"><div class="icon">👤</div><h3>Role-based access</h3><p>Every person sees only their own site or, for corporate roles, all sites.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="band">
+  <div><h2>See it with your own site's numbers</h2><p>Send a year of bills and production, and we'll show you the dashboard on your data.</p></div>
+  <a class="btn primary" href="about.html#contact">Book an intro call</a>
+</div></div></section>
+
+<footer><div class="wrap">
+  <div><a href="index.html"><img src="img/logo-white.svg" alt="ProjSafe" width="140" height="37"></a>
+    <p style="margin:12px 0 0;max-width:340px">Energy management for mines, mills and heavy industry. Based in Toronto, Ontario,
+      working across Canada.</p>
+    <p style="margin:10px 0 0"><a href="mailto:usman.naseer@projsafe.com" style="display:inline">usman.naseer@projsafe.com</a></p></div>
+  <div><h4>Company</h4><a href="index.html#services">Services</a><a href="platform.html">Platform</a>
+    <a href="platform.html#app">Mobile app</a><a href="clients.html">Clients</a><a href="about.html">About us</a></div>
+  <div><h4>Resources</h4><a href="blog/index.html">Blog</a><a href="support.html">Support</a>
+    <a href="about.html#contact">Book an intro call</a><a href="login.html">Client login</a></div>
+  <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+    <a href="cookies.html">Cookie settings</a><a href="delete-account.html">Delete account or data</a></div>
+  <div class="legal">© <span id="yr"></span> ProjSafe. All rights reserved. Dashboard and app images on this site show
+    demonstration data.</div>
+</div></footer>
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+  <p><b style="color:var(--navy)">Cookies on this site.</b> We use only the cookies needed for the site and the client
+    dashboard to work. We don't use advertising or tracking cookies. <a href="cookies.html">Cookie settings</a></p>
+  <div class="row"><button class="ok" onclick="psCookie('essential')">OK</button>
+    <button class="set" onclick="location.href='cookies.html'">Settings</button></div>
+</div>
+<script src="site.js"></script>
+</body></html>

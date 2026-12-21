@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookie settings — ProjSafe</title><meta name="description" content="Cookies used on the ProjSafe website and dashboard, and your settings.">
+<meta name="theme-color" content="#16171B">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Cookie settings — ProjSafe"><meta property="og:description" content="Cookies used on the ProjSafe website and dashboard, and your settings.">
+<meta property="og:image" content="https://projsafe.com/img/dashboard-home.webp">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="ProjSafe home"><img src="img/logo-white.svg" alt="ProjSafe" width="128" height="34"></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+  <nav class="main"><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="clients.html">Clients</a><a href="blog/index.html">Blog</a><a href="about.html">About us</a><a class="login" href="login.html">Client login</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Legal</div><h1>Cookie settings</h1>
+  <p>Effective December 20, 2026</p></div></section>
+<section><div class="wrap prose">
+  <p>Cookies are small files a website stores in your browser. ProjSafe uses as few as possible.</p>
+  <div class="switch-row"><div><b>Essential</b><small>Needed for the site and the client dashboard to work and stay secure
+      (for example, protection against cross-site request forgery while you are signed in, and remembering this choice).
+      Always on.</small></div><input type="checkbox" checked disabled aria-label="Essential cookies, always on"></div>
+  <div class="switch-row"><div><b>Analytics</b><small>We do not use analytics cookies today. If we add privacy-friendly
+      analytics later, it will stay off unless you turn it on here.</small></div>
+    <input type="checkbox" id="ck-analytics" aria-label="Analytics cookies"></div>
+  <div class="switch-row"><div><b>Advertising and tracking</b><small>Never used.</small></div>
+    <input type="checkbox" disabled aria-label="Advertising cookies, never used"></div>
+  <p style="margin-top:20px"><button class="btn primary" style="border:0;cursor:pointer" onclick="psCookie(document.getElementById('ck-analytics').checked ? 'all' : 'essential'); this.textContent='Saved';">Save settings</button></p>
+  <h2>Details</h2>
+  <table>
+    <tr><th>Name</th><th>Where</th><th>Purpose</th><th>Kept</th></tr>
+    <tr><td>ps_cookie_choice</td><td>projsafe.com (stored in your browser)</td><td>Remembers your cookie choice</td><td>12 months</td></tr>
+    <tr><td>Dashboard session and security cookies</td><td>Client dashboard</td><td>Keep you signed in for the session and protect
+      forms against forgery</td><td>Until you close the browser or sign out</td></tr>
+  </table>
+  <p>The Android app does not use cookies; it keeps its sign-in token in the phone's encrypted storage. See the
+    <a href="privacy.html">privacy policy</a>.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><a href="index.html"><img src="img/logo-white.svg" alt="ProjSafe" width="140" height="37"></a>
+    <p style="margin:12px 0 0;max-width:340px">Energy management for mines, mills and heavy industry. Based in Toronto, Ontario,
+      working across Canada.</p>
+    <p style="margin:10px 0 0"><a href="mailto:usman.naseer@projsafe.com" style="display:inline">usman.naseer@projsafe.com</a></p></div>
+  <div><h4>Company</h4><a href="index.html#services">Services</a><a href="platform.html">Platform</a>
+    <a href="platform.html#app">Mobile app</a><a href="clients.html">Clients</a><a href="about.html">About us</a></div>
+  <div><h4>Resources</h4><a href="blog/index.html">Blog</a><a href="support.html">Support</a>
+    <a href="about.html#contact">Book an intro call</a><a href="login.html">Client login</a></div>
+  <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+    <a href="cookies.html">Cookie settings</a><a href="delete-account.html">Delete account or data</a></div>
+  <div class="legal">© <span id="yr"></span> ProjSafe. All rights reserved. Dashboard and app images on this site show
+    demonstration data.</div>
+</div></footer>
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+  <p><b style="color:var(--navy)">Cookies on this site.</b> We use only the cookies needed for the site and the client
+    dashboard to work. We don't use advertising or tracking cookies. <a href="cookies.html">Cookie settings</a></p>
+  <div class="row"><button class="ok" onclick="psCookie('essential')">OK</button>
+    <button class="set" onclick="location.href='cookies.html'">Settings</button></div>
+</div>
+<script src="site.js"></script>
+</body></html>

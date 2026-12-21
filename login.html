@@ -2,16 +2,20 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Client login — ProjSafe</title><meta name="description" content="Sign in to the ProjSafe Energy Command Center.">
+<meta name="theme-color" content="#16171B">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Client login — ProjSafe"><meta property="og:description" content="Sign in to the ProjSafe Energy Command Center.">
+<meta property="og:image" content="https://projsafe.com/img/dashboard-home.webp">
 <link rel="stylesheet" href="styles.css">
 </head><body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><span class="mark">⚡</span><span class="name">Proj<em>Safe</em></span></a>
+  <a class="brand" href="index.html" aria-label="ProjSafe home"><img src="img/logo-white.svg" alt="ProjSafe" width="128" height="34"></a>
   <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
-  <nav class="main"><a href="index.html">Home</a><a href="clients.html">Clients</a><a href="about.html">About us</a><a class="login" href="login.html">Client login</a></nav>
+  <nav class="main"><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="clients.html">Clients</a><a href="blog/index.html">Blog</a><a href="about.html">About us</a><a class="login" href="login.html">Client login</a></nav>
 </div></header>
 
 <div class="login-wrap"><div class="login-card">
-  <div class="brand" style="color:var(--navy);justify-content:center"><span class="mark">⚡</span><span class="name">Proj<em>Safe</em></span></div>
+  <img src="img/logo.svg" alt="ProjSafe" width="170" height="45" style="margin:0 auto 6px">
   <h1>Client login</h1>
   <p>Sign in to the Energy Command Center with the username and password your administrator gave you.</p>
   <div class="cta" style="justify-content:center"><a class="btn blue" id="go" href="#">Continue to sign in</a></div>
@@ -20,11 +24,24 @@
 </div></div>
 
 <footer><div class="wrap">
-  <div><div class="brand" style="font-size:21px"><span class="mark">⚡</span><span class="name">Proj<em>Safe</em></span></div>
-    <p style="margin:12px 0 0;max-width:360px">Energy management for mines, mills and heavy industry. Based in Toronto, Ontario, working across Canada.</p></div>
-  <div><h4>Company</h4><a href="index.html#services">Services</a><a href="index.html#platform">Platform</a><a href="clients.html">Clients</a><a href="about.html">About us</a></div>
-  <div><h4>Contact</h4><a href="about.html#contact">Book an intro call</a><a href="login.html">Client login</a></div>
-  <div class="legal">© <span id="yr"></span> ProjSafe. All rights reserved. Dashboard images on this site show demonstration data.</div>
+  <div><a href="index.html"><img src="img/logo-white.svg" alt="ProjSafe" width="140" height="37"></a>
+    <p style="margin:12px 0 0;max-width:340px">Energy management for mines, mills and heavy industry. Based in Toronto, Ontario,
+      working across Canada.</p>
+    <p style="margin:10px 0 0"><a href="mailto:usman.naseer@projsafe.com" style="display:inline">usman.naseer@projsafe.com</a></p></div>
+  <div><h4>Company</h4><a href="index.html#services">Services</a><a href="platform.html">Platform</a>
+    <a href="platform.html#app">Mobile app</a><a href="clients.html">Clients</a><a href="about.html">About us</a></div>
+  <div><h4>Resources</h4><a href="blog/index.html">Blog</a><a href="support.html">Support</a>
+    <a href="about.html#contact">Book an intro call</a><a href="login.html">Client login</a></div>
+  <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+    <a href="cookies.html">Cookie settings</a><a href="delete-account.html">Delete account or data</a></div>
+  <div class="legal">© <span id="yr"></span> ProjSafe. All rights reserved. Dashboard and app images on this site show
+    demonstration data.</div>
 </div></footer>
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice">
+  <p><b style="color:var(--navy)">Cookies on this site.</b> We use only the cookies needed for the site and the client
+    dashboard to work. We don't use advertising or tracking cookies. <a href="cookies.html">Cookie settings</a></p>
+  <div class="row"><button class="ok" onclick="psCookie('essential')">OK</button>
+    <button class="set" onclick="location.href='cookies.html'">Settings</button></div>
+</div>
 <script src="site.js"></script>
 </body></html>
